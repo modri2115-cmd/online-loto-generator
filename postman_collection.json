@@ -1,0 +1,211 @@
+{
+  "info": {
+    "name": "Online Loto Generator - Checkpoint1",
+    "_postman_id": "uuid-checkpoint1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET /api/users",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/users",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/users/1",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/users/1",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "users",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /api/users",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Test User\",\"email\":\"test@example.com\"}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/users",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "users"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/lotto/tickets",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/lotto/tickets",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "lotto",
+            "tickets"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /api/lotto/tickets",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"userId\":1,\"numbers\":[3,7,11,15,21,33,42]}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/lotto/tickets",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "lotto",
+            "tickets"
+          ]
+        }
+      }
+    },
+    {
+      "name": "PATCH /api/lotto/tickets/1",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"numbers\":[5,10,15,20,25,30,35]}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/lotto/tickets/1",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "lotto",
+            "tickets",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/lotto/tickets/1",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "http://localhost:3000/api/lotto/tickets/1",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "lotto",
+            "tickets",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/lotto/draws",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/lotto/draws",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "lotto",
+            "draws"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /api/lotto/draws",
+      "request": {
+        "method": "POST",
+        "url": {
+          "raw": "http://localhost:3000/api/lotto/draws",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "lotto",
+            "draws"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/lotto/check/1/1",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:3000/api/lotto/check/1/1",
+          "host": [
+            "http://localhost:3000"
+          ],
+          "path": [
+            "api",
+            "lotto",
+            "check",
+            "1",
+            "1"
+          ]
+        }
+      }
+    }
+  ]
+}
